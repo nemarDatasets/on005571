@@ -2,6 +2,7 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Expectation of Conflict Stimuli ",
+  "description": "This dataset, titled Expectation of Conflict Stimuli, accompanies a study of how the brain forms expectations about upcoming conflict and adapts to it. It is associated with research on the role of lateral prefrontal theta oscillations in a computational mechanism underlying conflict expectation and adaptation. The dataset is organized in BIDS format and mirrored on NEMAR from OpenNeuro.",
   "license": "CC0",
   "dataset_type": "raw",
   "authors": {
@@ -14,6 +15,25 @@
       "orcid": "0000-0003-4261-0678"
     }
   },
+  "keywords": [
+    {
+      "term": "conflict expectation"
+    },
+    {
+      "term": "cognitive control"
+    },
+    {
+      "term": "theta oscillations"
+    },
+    {
+      "term": "Prefrontal Cortex",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D017397"
+    },
+    {
+      "term": "EEG"
+    }
+  ],
   "related_identifiers": [
     {
       "identifier": "10.18112/openneuro.ds005571.v1.0.1",
@@ -55,15 +75,15 @@
     }
   ],
   "resource_type_general": "Dataset",
+  "resource_type_specific": "Structural MRI Dataset",
   "modalities": [
     "anat",
     "fmap",
     "func",
     "eeg"
   ],
-  "resource_type_specific": "Structural MRI Dataset",
   "sizes": [
-    "67.4 GB (301 files)"
+    "62.76 GB (246 files)"
   ],
   "formats": [
     ".eeg",
@@ -74,24 +94,6 @@
     ".vhdr",
     ".vmrk",
     ".yml"
-  ],
-  "description": "This dataset contains EEG recordings from a study examining expectation effects on conflict processing, in which participants performed a task involving conflict stimuli under varying levels of expectation. The data support investigations into the neural mechanisms underlying cognitive control and expectation-driven modulation of conflict-related brain activity. This dataset is mirrored on NEMAR from OpenNeuro (ds005571).",
-  "keywords": [
-    {
-      "term": "EEG"
-    },
-    {
-      "term": "cognitive control"
-    },
-    {
-      "term": "conflict processing"
-    },
-    {
-      "term": "expectation"
-    },
-    {
-      "term": "neuroscience"
-    }
   ],
   "source_hash": "9213ebd060dae4d607626af3b8348c1dd2b4a58c642044504a9170e6cec7492a"
 }
