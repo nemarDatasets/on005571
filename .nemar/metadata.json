@@ -1,99 +1,50 @@
 {
   "version": "2.0",
-  "pipeline_stage": "validated",
+  "dataset_id": "on005571",
+  "source": "openneuro",
+  "source_id": "ds005571",
   "title": "Expectation of Conflict Stimuli ",
-  "description": "This dataset, titled Expectation of Conflict Stimuli, accompanies a study of how the brain forms expectations about upcoming conflict and adapts to it. It is associated with research on the role of lateral prefrontal theta oscillations in a computational mechanism underlying conflict expectation and adaptation. The dataset is organized in BIDS format and mirrored on NEMAR from OpenNeuro.",
-  "license": "CC0",
-  "dataset_type": "raw",
   "authors": {
     "María Paz Martínez-Molina": {},
-    "Alejandra Figueroa-Vargas": {
-      "orcid": "0000-0001-9778-2851"
-    },
+    "Alejandra Figueroa-Vargas": {},
     "Francisco Zamorano": {},
-    "Pablo Billeke": {
-      "orcid": "0000-0003-4261-0678"
-    }
+    "Pablo Billeke": {}
   },
-  "keywords": [
-    {
-      "term": "conflict expectation"
-    },
-    {
-      "term": "cognitive control"
-    },
-    {
-      "term": "theta oscillations"
-    },
-    {
-      "term": "Prefrontal Cortex",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D017397"
-    },
-    {
-      "term": "EEG"
-    }
-  ],
+  "license": "CC0",
+  "dataset_type": "raw",
   "related_identifiers": [
     {
       "identifier": "10.18112/openneuro.ds005571.v1.0.1",
       "identifier_type": "DOI",
-      "relation_type": "IsDerivedFrom"
-    },
-    {
-      "identifier": "10.1038/s41467-024-54244-8",
-      "identifier_type": "DOI",
-      "relation_type": "IsDescribedBy"
-    },
-    {
-      "identifier": "https://github.com/nemarDatasets/on005571",
-      "identifier_type": "URL",
-      "relation_type": "IsDescribedBy"
-    },
-    {
-      "identifier": "https://nemar.org/dataset/on005571",
-      "identifier_type": "URL",
-      "relation_type": "IsDescribedBy"
+      "relation_type": "IsIdenticalTo"
     }
+  ],
+  "pipeline_stage": "seeded",
+  "bids_version": "1.9.0",
+  "recording_modality": [
+    "anat",
+    "eeg",
+    "fmap",
+    "func"
+  ],
+  "datatypes": [
+    "anat",
+    "eeg",
+    "fmap",
+    "func"
   ],
   "funding_references": [
     {
-      "funder_name": "ANID FONDECYT",
-      "award_number": "11140535"
+      "funder_name": "ANID FONDECYT 11140535"
     },
     {
-      "funder_name": "ANID FONDECYT",
-      "award_number": "1181295"
+      "funder_name": "ANID FONDECYT 1181295"
     },
     {
-      "funder_name": "ANID FONDECYT",
-      "award_number": "1211227"
+      "funder_name": "ANID FONDECYT 1211227"
     },
     {
-      "funder_name": "ANID FONDEQUIP",
-      "award_number": "EQM150076"
+      "funder_name": "ANID FONDEQUIP EQM150076"
     }
-  ],
-  "resource_type_general": "Dataset",
-  "resource_type_specific": "Structural MRI Dataset",
-  "modalities": [
-    "anat",
-    "fmap",
-    "func",
-    "eeg"
-  ],
-  "sizes": [
-    "62.76 GB (246 files)"
-  ],
-  "formats": [
-    ".eeg",
-    ".gz",
-    ".json",
-    ".md",
-    ".tsv",
-    ".vhdr",
-    ".vmrk",
-    ".yml"
-  ],
-  "source_hash": "9213ebd060dae4d607626af3b8348c1dd2b4a58c642044504a9170e6cec7492a"
+  ]
 }
